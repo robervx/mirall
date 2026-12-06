@@ -1310,5 +1310,20 @@
   {
     "timestamp": "2026-12-05T22:10:33.179Z",
     "distritosActivos": []
+  },
+  {
+    "timestamp": "2026-12-06T03:42:32.077Z",
+    "distritosActivos": [
+      {
+        "codigo": "06",
+        "nombre": "El Pla del Real",
+        "anticipacionMin": 17
+      },
+      {
+        "codigo": "10",
+        "nombre": "Quatre Carreres",
+        "anticipacionMin": 17
+      }
+    ]
   }
 ]
