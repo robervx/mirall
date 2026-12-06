@@ -1325,5 +1325,45 @@
         "anticipacionMin": 17
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-06T12:55:24.071Z",
+    "distritosActivos": [
+      {
+        "codigo": "01",
+        "nombre": "Ciutat Vella",
+        "anticipacionMin": 5
+      },
+      {
+        "codigo": "02",
+        "nombre": "l'Eixample",
+        "anticipacionMin": 5
+      },
+      {
+        "codigo": "03",
+        "nombre": "Extramurs",
+        "anticipacionMin": 5
+      },
+      {
+        "codigo": "04",
+        "nombre": "Campanar",
+        "anticipacionMin": 5
+      },
+      {
+        "codigo": "06",
+        "nombre": "El Pla del Real",
+        "anticipacionMin": 5
+      },
+      {
+        "codigo": "10",
+        "nombre": "Quatre Carreres",
+        "anticipacionMin": 5
+      },
+      {
+        "codigo": "12",
+        "nombre": "Camins al Grau",
+        "anticipacionMin": 5
+      }
+    ]
   }
 ]
