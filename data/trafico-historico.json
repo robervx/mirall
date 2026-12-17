@@ -1,219 +1,5 @@
 [
   {
-    "timestamp": "2026-11-17T16:43:18.543Z",
-    "distritos": [
-      {
-        "codigo": "01",
-        "congestion": 0,
-        "muestras": 29,
-        "porEstado": {
-          "fluido": 29,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "02",
-        "congestion": 0,
-        "muestras": 23,
-        "porEstado": {
-          "fluido": 23,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "03",
-        "congestion": 0.13846153846153844,
-        "muestras": 26,
-        "porEstado": {
-          "fluido": 21,
-          "denso": 2,
-          "congestionado": 0,
-          "cortado": 3
-        }
-      },
-      {
-        "codigo": "04",
-        "congestion": 0.013333333333333332,
-        "muestras": 45,
-        "porEstado": {
-          "fluido": 43,
-          "denso": 2,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "05",
-        "congestion": 0,
-        "muestras": 18,
-        "porEstado": {
-          "fluido": 18,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "06",
-        "congestion": 0.008571428571428572,
-        "muestras": 35,
-        "porEstado": {
-          "fluido": 34,
-          "denso": 1,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "07",
-        "congestion": 0.047368421052631574,
-        "muestras": 19,
-        "porEstado": {
-          "fluido": 16,
-          "denso": 3,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "08",
-        "congestion": 0.07692307692307693,
-        "muestras": 13,
-        "porEstado": {
-          "fluido": 12,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 1
-        }
-      },
-      {
-        "codigo": "09",
-        "congestion": 0,
-        "muestras": 24,
-        "porEstado": {
-          "fluido": 24,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "10",
-        "congestion": 0,
-        "muestras": 48,
-        "porEstado": {
-          "fluido": 48,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "11",
-        "congestion": 0,
-        "muestras": 29,
-        "porEstado": {
-          "fluido": 29,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "12",
-        "congestion": 0,
-        "muestras": 29,
-        "porEstado": {
-          "fluido": 29,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "13",
-        "congestion": 0,
-        "muestras": 15,
-        "porEstado": {
-          "fluido": 15,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "14",
-        "congestion": 0.08571428571428572,
-        "muestras": 7,
-        "porEstado": {
-          "fluido": 5,
-          "denso": 2,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "15",
-        "congestion": 0,
-        "muestras": 13,
-        "porEstado": {
-          "fluido": 13,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "16",
-        "congestion": 0.015789473684210527,
-        "muestras": 19,
-        "porEstado": {
-          "fluido": 18,
-          "denso": 1,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "17",
-        "congestion": 0,
-        "muestras": 10,
-        "porEstado": {
-          "fluido": 10,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "18",
-        "congestion": 0,
-        "muestras": 3,
-        "porEstado": {
-          "fluido": 3,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      },
-      {
-        "codigo": "19",
-        "congestion": 0,
-        "muestras": 2,
-        "porEstado": {
-          "fluido": 2,
-          "denso": 0,
-          "congestionado": 0,
-          "cortado": 0
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-17T23:45:33.165Z",
     "distritos": [
       {
@@ -14737,6 +14523,220 @@
         "porEstado": {
           "fluido": 10,
           "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "18",
+        "congestion": 0,
+        "muestras": 4,
+        "porEstado": {
+          "fluido": 4,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "19",
+        "congestion": 0,
+        "muestras": 2,
+        "porEstado": {
+          "fluido": 2,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-17T17:42:31.533Z",
+    "distritos": [
+      {
+        "codigo": "01",
+        "congestion": 0.011111111111111112,
+        "muestras": 27,
+        "porEstado": {
+          "fluido": 26,
+          "denso": 1,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "02",
+        "congestion": 0.024,
+        "muestras": 25,
+        "porEstado": {
+          "fluido": 23,
+          "denso": 2,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "03",
+        "congestion": 0.05555555555555555,
+        "muestras": 27,
+        "porEstado": {
+          "fluido": 22,
+          "denso": 5,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "04",
+        "congestion": 0.036734693877551024,
+        "muestras": 49,
+        "porEstado": {
+          "fluido": 43,
+          "denso": 6,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "05",
+        "congestion": 0.016666666666666666,
+        "muestras": 18,
+        "porEstado": {
+          "fluido": 17,
+          "denso": 1,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "06",
+        "congestion": 0.02727272727272727,
+        "muestras": 33,
+        "porEstado": {
+          "fluido": 30,
+          "denso": 3,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "07",
+        "congestion": 0.049999999999999996,
+        "muestras": 18,
+        "porEstado": {
+          "fluido": 15,
+          "denso": 3,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "08",
+        "congestion": 0,
+        "muestras": 13,
+        "porEstado": {
+          "fluido": 13,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "09",
+        "congestion": 0.013043478260869565,
+        "muestras": 23,
+        "porEstado": {
+          "fluido": 22,
+          "denso": 1,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "10",
+        "congestion": 0,
+        "muestras": 48,
+        "porEstado": {
+          "fluido": 48,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "11",
+        "congestion": 0,
+        "muestras": 31,
+        "porEstado": {
+          "fluido": 31,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "12",
+        "congestion": 0,
+        "muestras": 28,
+        "porEstado": {
+          "fluido": 28,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "13",
+        "congestion": 0,
+        "muestras": 14,
+        "porEstado": {
+          "fluido": 14,
+          "denso": 0,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "14",
+        "congestion": 0.09999999999999999,
+        "muestras": 6,
+        "porEstado": {
+          "fluido": 4,
+          "denso": 2,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "15",
+        "congestion": 0.06428571428571428,
+        "muestras": 14,
+        "porEstado": {
+          "fluido": 11,
+          "denso": 3,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "16",
+        "congestion": 0.031578947368421054,
+        "muestras": 19,
+        "porEstado": {
+          "fluido": 17,
+          "denso": 2,
+          "congestionado": 0,
+          "cortado": 0
+        }
+      },
+      {
+        "codigo": "17",
+        "congestion": 0.03,
+        "muestras": 10,
+        "porEstado": {
+          "fluido": 9,
+          "denso": 1,
           "congestionado": 0,
           "cortado": 0
         }
