@@ -17,7 +17,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -29,7 +29,7 @@
       "resumen": "Programa De 10:30 – 13:00 horas. Los más pequeños tendrán su propia celebración para despedir el 2026 y dar la bienvenida al nuevo año. A partir de las 10:30 h, la plaza del Ayuntamiento se llenará de música, animación y confeti en una fiesta especialmente pensada para que niños y familias disfruten…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/campanadas-fin-de-ano-2026",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -41,7 +41,7 @@
       "resumen": "La 41 San Silvestre Popular Valenciana El Corte Inglés, organizada por la Concejalía de Deportes y la Fundación Deportiva Municipal de València, inicia este sábado 5 de diciembre la venta de sus 18.000 dorsales generales para participar en una de las citas deportivas más populares y festivas de la N…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/41e-edicio-de-la-sant-silvestre-popular-de-valencia-26",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -53,31 +53,7 @@
       "resumen": "València Sostenible llevará a cabo una emocionante serie de actividades para toda la familia durante las vacaciones de Navidad. Esta iniciativa busca no solo entretener a las familias durante las vacaciones, sino también sensibilizarlas sobre la importancia de adoptar comportamientos sostenibles en…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/nadal-diveractiu-2026-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "exposicion-mujeres-leyendas-del-deporte-en-expojove",
-      "titulo": "Exposición 'Mujeres Leyendas del Deporte' en ExpoJove",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-12-25T00:00:00.000Z",
-      "fechaFin": "2027-01-03T00:00:00.000Z",
-      "resumen": "El deporte femenino será uno de los protagonistas del espacio de la Fundación Deportiva Municipal (FDM) en ExpoJove, que este año acogerá la exposición itinerante ‘Mujeres Leyendas del Deporte’, impulsada por la Asociación Museo del Deporte. La muestra permitirá a los visitantes acercarse a la histo…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-mujeres-leyendas-del-deporte-en-expojove",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "expojove-2026-2027",
-      "titulo": "Expojove",
-      "categoria": "NAVIDAD",
-      "fechaInicio": "2026-12-25T00:00:00.000Z",
-      "fechaFin": "2027-01-03T00:00:00.000Z",
-      "resumen": "La 43.ª edición de Expojove llega esta Navidad a Feria Valencia con una nueva propuesta llena de actividades, juegos y experiencias gratuitas para disfrutar en familia. Una cita pensada para que niños/as y jóvenes de todas las edades encuentren propuestas adaptadas a sus intereses, desde actividades…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/expojove-2026-2027",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -89,7 +65,43 @@
       "resumen": "El Parc Central de València vuelve a convertirse esta Navidad en La Central, un espacio de más de 5.000 m² pensado para disfrutar en familia de unas fechas llenas de actividades, entretenimiento y ambiente navideño. Un lugar donde los más pequeños/as podrán vivir de cerca la llegada de la Navidad y…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-central-del-nadal-2026-2027",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "exposicion-mujeres-leyendas-del-deporte-en-expojove",
+      "titulo": "Exposición 'Mujeres Leyendas del Deporte' en ExpoJove",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-12-25T00:00:00.000Z",
+      "fechaFin": "2027-01-03T00:00:00.000Z",
+      "resumen": "El deporte femenino será uno de los protagonistas del espacio de la Fundación Deportiva Municipal (FDM) en ExpoJove, que este año acogerá la exposición itinerante ‘Mujeres Leyendas del Deporte’, impulsada por la Asociación Museo del Deporte. La muestra permitirá a los visitantes acercarse a la histo…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-mujeres-leyendas-del-deporte-en-expojove",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "expojove-2026-2027",
+      "titulo": "Expojove",
+      "categoria": "NAVIDAD",
+      "fechaInicio": "2026-12-25T00:00:00.000Z",
+      "fechaFin": "2027-01-03T00:00:00.000Z",
+      "resumen": "La 43.ª edición de Expojove llega esta Navidad a Feria Valencia con una nueva propuesta llena de actividades, juegos y experiencias gratuitas para disfrutar en familia. Una cita pensada para que niños/as y jóvenes de todas las edades encuentren propuestas adaptadas a sus intereses, desde actividades…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/expojove-2026-2027",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "paje-real-26-27",
+      "titulo": "Paje Real",
+      "categoria": "NAVIDAD",
+      "fechaInicio": "2026-12-23T00:00:00.000Z",
+      "fechaFin": "2027-01-04T00:00:00.000Z",
+      "resumen": "La llegada de los Reyes Magos está cada vez más cerca y el Paje Real se prepara para recoger los deseos de los niños de València. Junto al Buzón Real, recorrerá los distintos barrios y pedanías de la ciudad para recibir sus cartas y hacerlas llegar a Melchor, Gaspar y Baltasar. Será una oportunidad…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/paje-real-26-27",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -109,19 +121,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "paje-real-26-27",
-      "titulo": "Paje Real",
-      "categoria": "NAVIDAD",
-      "fechaInicio": "2026-12-23T00:00:00.000Z",
-      "fechaFin": "2027-01-04T00:00:00.000Z",
-      "resumen": "La llegada de los Reyes Magos está cada vez más cerca y el Paje Real se prepara para recoger los deseos de los niños de València. Junto al Buzón Real, recorrerá los distintos barrios y pedanías de la ciudad para recibir sus cartas y hacerlas llegar a Melchor, Gaspar y Baltasar. Será una oportunidad…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/paje-real-26-27",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -133,7 +133,7 @@
       "resumen": "23 de diciembre\n• 18:00 –19:00 h: Orfeó Valencià Infantil (OVI). Coral Barcavella y Coral Gatapata. Actuación coral.\n• 19:00–20:00 h: A.C. La Carraspera. Actuación de danza y folklore valenciano. 24 de diciembre\n• 12:00 h: Coral AAACEMA acompañados por la Agrupación Musical Nuestra Señora de Tejeda.…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/conciertos-de-navidad-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -153,7 +153,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -180,7 +180,19 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "la-lonja-que-no-vemos",
+      "titulo": "Exposición “La Lonja que no vemos”",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-12-18T00:00:00.000Z",
+      "fechaFin": "2027-02-27T00:00:00.000Z",
+      "resumen": "En el marco del 30 aniversario de la Lonja de la Seda como Patrimonio de la Humanidad por parte de la Unesco, la exposición temporal “La Lonja que no vemos” permite acceder al monumento desde un punto de vista diferente, próximo a la mirada de sus artífices, con el auxilio de las nuevas tecnologías.…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-lonja-que-no-vemos",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -200,19 +212,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "la-lonja-que-no-vemos",
-      "titulo": "Exposición “La Lonja que no vemos”",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-12-18T00:00:00.000Z",
-      "fechaFin": "2027-02-27T00:00:00.000Z",
-      "resumen": "En el marco del 30 aniversario de la Lonja de la Seda como Patrimonio de la Humanidad por parte de la Unesco, la exposición temporal “La Lonja que no vemos” permite acceder al monumento desde un punto de vista diferente, próximo a la mirada de sus artífices, con el auxilio de las nuevas tecnologías.…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-lonja-que-no-vemos",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -224,7 +224,7 @@
       "resumen": "18 de diciembre, de 19:30 a 20:30 horas: Concierto Joven Melani. 19 de diciembre:\n\nDe 11:00 a 14:00 horas: Laberinto scaperoom 12-14 años.\nDe 16:00 a 19:00 horas: Scaperoom 15-18 años. •    22 de diciembre, de 16:30 a 19:30 horas: Espacio gamer 12-18 años.\n•    23 de diciembre:\nDe 11:00 a 14:00 hora…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programaci%C3%B3n-infantil-y-juvenil-en-navidad-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -236,7 +236,7 @@
       "resumen": "La Sala de Exposiciones del Ayuntamiento de València acoge la exposición “Genaro Lahuerta. Vanguardia y Modernidad”, comisariada por Llanos Argudo con motivo del cincuenta aniversario de la exposición que el artista celebró en este mismo espacio. Con esta muestra, la obra de Genaro Lahuerta (1905-19…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-genaro-lahuerta",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -248,7 +248,7 @@
       "resumen": "La Galería del Tossal acoge la exposición temporal “Blanca Martí. La armonía de la materia”, una propuesta artística que invita a pensar las posibilidades expresivas de la materia a través del color, el volumen, la textura y la luz. Esta muestra, comisariada por la crítica de arte valenciana Marisol…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-la-armonia-de-la-materia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -260,7 +260,7 @@
       "resumen": "13 de diciembre, 11:30 horas. Entradas desde 10€. Escuela Coral “Pequeños Cantores de València”, a beneficio de la Fundación Columbus. 16 de diciembre, 19:30 horas. Entradas desde 5€. Concierto solidario a favor de Farmamundi \nORQUESTA FILARMÓNICA DE LA UNIVERSITAT DE VALÈNCIA\nHilari Garcia Gázquez,…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/navidad-en-el-palau-de-la-m%C3%BAsica-2026",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -272,7 +272,7 @@
       "resumen": "- Sábado 12 de diciembre, 11:30 h. Bebeteca de Navidad \n“El Árbol de Navidad”. Bebeteca y montaje del árbol de Navidad con los más pequeños. Con Laia Cuentacuentos. Para niños y niñas menores de 3 años. - Sábado 19 de diciembre. 11:30 h. Cuentacuentos Navideño “Los tres cascabeles” Con Laia Cuentacu…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/navidad-en-los-centros-culturales-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -284,7 +284,7 @@
       "resumen": "La Concejalía de Turismo ha preparado una programación llena de magia e ilusión por todos los barrios de València. De esta manera, las familias podrán divertirse mientras conocen su ciudad. Estas actividades permitirán vivir la Navidad de una manera abierta y accesible, ya que tanto el espacio como…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/actividades-navidenas-gratuitas-de-turismo-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -296,7 +296,7 @@
       "resumen": "El Palacio de Cervelló acoge la exposición “Almela i Vives. Memoria de Valencia”, escritor, historiador, periodista, archivero y cronista oficial de la ciudad de València, declarado Escritor del Año por la Acadèmia Valenciana de la Llengua (AVL). La muestra, comisariada por Vicent Baydal, repasa la…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-almela-i-vives",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -308,7 +308,7 @@
       "resumen": "El Mercado de Colón ofrecerá a sus visitantes un variado programa de actividades durante la Navidad 2026: 1 al 8 de diciembre: Asociación de Belenistas. 9 y 10 de diciembre: La Séptima Market, de 11:00 a 21:00 horas 11 y 12 de diciembre: Vintageria Market, de 11:00 a 21:00 horas 13 y 14 de diciembre…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/navidad-en-el-mercado-de-colon-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -320,7 +320,7 @@
       "resumen": "Las reservas se pueden realizar a partir del 10 de diciembre a las 10:00 horas. - Visita teatralizada \"Entre pinceles y pasiones\"\nPúblico: Familiar\nDía y hora: Sábados 26 de diciembre y 2 de enero a las 11:00 y a las 12:15 h.\nDuración: 1 hora\nDescripción: La Casa Museo Benlliure contará con una anfi…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/navidad-en-los-museos-municipales-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -328,7 +328,7 @@
       "titulo": "Actividades navideñas en Mercados Municipales",
       "categoria": "NAVIDAD",
       "fechaInicio": "2026-12-04T00:00:00.000Z",
-      "fechaFin": "2026-11-30T00:00:00.000Z",
+      "fechaFin": "2027-01-01T00:00:00.000Z",
       "resumen": "Esta Navidad, el Mercat del Grao presenta una programación para compartir con amigos y familia, y conocer a gente del barrio. Todas las actividades son gratuitas. - Sábados por la mañana, del 12 de diciembre al 2 de enero: actuaciones de cuartetos de cuerda. - 5 de diciembre: taller de velas y porta…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/actividades-navidenas-en-mercados-municipales-26-27",
       "distritosMencionados": [
@@ -347,7 +347,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -367,7 +367,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -379,19 +379,7 @@
       "resumen": "El Barco de la Navidad vuelve a Valencia con nuevas sorpresas y toda la ilusión de compartir estas fiestas en familia. Este año 2026, toda la aventura se vive en un único barco. La experiencia comenzará descubriendo la peculiar cueva del Grinch, un rincón lleno de sorpresas, travesuras y diversión p…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/barco-de-la-navidad-en-la-marina-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "la-musica-enciende-la-navidad-26-27",
-      "titulo": "La música enciende la Navidad",
-      "categoria": "ESPECTÁCULOS",
-      "fechaInicio": "2026-12-03T00:00:00.000Z",
-      "fechaFin": "2027-01-05T00:00:00.000Z",
-      "resumen": "Esta Navidad, València vuelve a llenarse de música, luz e ilusión. Bajo el lema «La música enciende la Navidad», la ciudad celebra unas fiestas en las que la música y la iluminación transforman sus calles y plazas en espacios de encuentro y celebración. El viernes 4 de diciembre, a las 19:30 horas,…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-musica-enciende-la-navidad-26-27",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -403,7 +391,19 @@
       "resumen": "El tradicional Belén Monumental regresa al Salón de Cristal del Ayuntamiento de València de la mano de la Asociación de Belenistas de València. Bajo el título «El Latido de la Tradición y la Luz», esta representación combina el nacimiento de Jesús con un homenaje a la historia y las tradiciones de n…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/belenes-municipales-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "la-musica-enciende-la-navidad-26-27",
+      "titulo": "La música enciende la Navidad",
+      "categoria": "ESPECTÁCULOS",
+      "fechaInicio": "2026-12-03T00:00:00.000Z",
+      "fechaFin": "2027-01-05T00:00:00.000Z",
+      "resumen": "Esta Navidad, València vuelve a llenarse de música, luz e ilusión. Bajo el lema «La música enciende la Navidad», la ciudad celebra unas fiestas en las que la música y la iluminación transforman sus calles y plazas en espacios de encuentro y celebración. El viernes 4 de diciembre, a las 19:30 horas,…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-musica-enciende-la-navidad-26-27",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -415,19 +415,7 @@
       "resumen": "Ja venen els reis es una plataforma web interactiva y educativa en valenciano, diseñada para que los niños/as y sus familias disfruten de la espera de los Reyes Magos con actividades lúdicas y culturales, como:\n-    Audiocuentos navideños. \n-    Lista de villancicos en Spotify.\n-    Carta a los Reye…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-carta-a-los-reyes-magos-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "centros-culturales-municipales",
-      "titulo": "CENTROS CULTURALES MUNICIPALES",
-      "categoria": "AGENDA INFANTIL",
-      "fechaInicio": "2026-11-30T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "València cuenta con cinco centros culturales a disposición de la ciudadanía, diseñados para fomentar la participación ciudadana, promover la cultura local y revitalizar los barrios mediante una programación accesible y gratuita. Su programación cuenta con talleres, teatro, música, cuentacuentos, cha…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/centros-culturales-municipales",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -447,7 +435,19 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "centros-culturales-municipales",
+      "titulo": "CENTROS CULTURALES MUNICIPALES",
+      "categoria": "AGENDA INFANTIL",
+      "fechaInicio": "2026-11-30T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "València cuenta con cinco centros culturales a disposición de la ciudadanía, diseñados para fomentar la participación ciudadana, promover la cultura local y revitalizar los barrios mediante una programación accesible y gratuita. Su programación cuenta con talleres, teatro, música, cuentacuentos, cha…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/centros-culturales-municipales",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -459,7 +459,7 @@
       "resumen": "El Palau de la Música es un auditorio de prestigio internacional y un punto de referencia esencial en la vida cultural de la ciudad. Inaugurado en 1987, contiene varias salas para audiciones musicales, congresos, exposiciones, espectáculos y proyecciones de cine, entre otras actividades. Es la sede…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/palau-de-la-musica-programacion-2026",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -471,7 +471,7 @@
       "resumen": "Las Bibliotecas Municipales de València conforman una extensa red de centros culturales con el objetivo de garantizar el acceso libre y gratuito de la ciudadanía a la información, el conocimiento y la cultura. Su función va más allá del préstamo de libros; actúan como puntos de encuentro, aprendizaj…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/biblioteques-municipals-programacio-mensual",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -491,7 +491,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -503,7 +503,7 @@
       "resumen": "Siempre que llega la Navidad, visitar la feria de atracciones se convierte en un plan imprescindible para disfrutar de diversión, emoción, risas y ambiente navideño. Este año cuenta con más de cuarenta atracciones, además de tómbolas, casetas de juegos y los tradicionales puestos de comida. Además,…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/feria-de-atracciones-de-navidad-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -515,7 +515,7 @@
       "resumen": "La Feria de Artesanía de Navidad de la plaza de la Reina cumple 25 años. Organizada por Arteval (Asociación de Artesanos y Artesanas de València) en colaboración con el Ayuntamiento de València, es una cita imprescindible para quienes buscan regalos artesanos elaborados por creadores/as locales. Más…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/mercados-navidenos-de-valencia-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -527,7 +527,7 @@
       "resumen": "La Asociación de comerciantes del Centro Histórico y Ensanche de València organiza diferentes actividades para disfrutar con amigos/as o en familia. Del 27 de noviembre 2026 al 6 de enero de 2027, en la Plaza del Ayuntamiento. Horario: - 27 y 30 noviembre, 1, 2, 3 y 4 de diciembre: de 15:00 a 22:00h…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/carrusel-pista-de-patinatge-i-tren-de-nadal-26-27",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -539,7 +539,7 @@
       "resumen": "¡La magia de la Navidad vuelve a levantar la carpa en València! Los tradicionales circos navideños harán disfrutar en familia de espectáculos llenos de emoción, risas y fantasía. Trapecistas, malabaristas, acróbatas, equilibristas, etc. llenarán cada función de ilusión, asombro y alegría. Del 21 de…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/circos-de-navidad-en-valencia-2026-2027",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -548,10 +548,10 @@
       "categoria": "TALLERES",
       "fechaInicio": "2026-11-18T00:00:00.000Z",
       "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": null,
+      "resumen": "La Oficina de l'Energia es un servicio público y gratuito de la fundación València Clima i Energia, del Ajuntament de València. Se trata de un espacio de información y formación dirigido a la ciudadanía, donde se proporciona asesoramiento personalizado, talleres y actividades relacionados con la ene…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/oficina-de-l-energia-actividades-gratuitas",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -571,7 +571,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -583,7 +583,7 @@
       "resumen": "La exposición temporal “Jaume I, regnar el futur”, organizada por el Ayuntamiento de València y la Diputación de València, invita a redescubrir la figura del monarca y analizar la trascendencia de su legado político, jurídico y cultural. La muestra, que forma parte de la programación conmemorativa d…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-jaume-i-regnar-el-futur-muvim",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -595,7 +595,7 @@
       "resumen": "La Alqueria dels moros es un edificio catalogado como Bien de Interés Cultural (BIC) desde 2004, que puede visitarse gratuitamente con cita previa. Se trata de un edificio residencial compendio de la arquitectura señorial y rural de la huerta valenciana de los siglos XIV, XVI y XVIII, que ofrece ele…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/alqueria-dels-moros-visitas-gratuitas",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -607,7 +607,7 @@
       "resumen": "La Casa Museo Benlliure acoge la exposición “El poverello de Asís bajo la mirada de José Benlliure”, una muestra conmemorativa que reúne los 65 originales que el pintor valenciano realizó hace un siglo para ilustrar la edición de lujo de San Francisco de Asís, publicada en València en octubre de 192…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-el-poverello-de-asis-jose-benlliure",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -619,7 +619,7 @@
       "resumen": "El centro de interpretación adaptado Més que unes Torres permite descubrir la historia y la arquitectura de les Torres dels Serrans, a través de una experiencia cultural accesible e inmersiva. El proyecto, impulsado por València Innovation Capital en colaboración con la Dirección General de Discapac…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/centro-de-interpretacion-adaptado-mes-que-unes-torres",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -631,7 +631,7 @@
       "resumen": "Más de un centenar de comisiones falleras participarán en Balls al Carrer, circuito itinerante organizado por la la Concejalía de Fallas y la Junta Central Fallera (JCF), que recorre algunos de los rincones más emblemáticos del centro de la ciudad de València. Las actuaciones se concentrarán en cuat…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/xxix-festival-de-balls-al-carrer",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -643,7 +643,7 @@
       "resumen": "El Museo de Historia de València acoge la exposición “La imagen del rey Jaume I. De monarca a símbolo posmoderno”, con motivo del 750 aniversario de la defunción real. La exposición presenta la imagen real a través de la Historia en tres períodos distintos: la época foral, que se prolonga desde el s…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-la-imagen-del-rey-jaume-i-museo-de-historia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -655,7 +655,7 @@
       "resumen": "Aviso: exposición prorrogada hasta el mes de enero. La Casa Museo Blasco Ibáñez acoge una exposición temporal que, con el título de ‘La València de Blasco Ibáñez’, rememora escenarios emblemáticos de la ciudad y de su entorno, así como algunos tipos característicos de la sociedad valenciana de final…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicion-la-valencia-de-blasco-ibanez",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -667,7 +667,7 @@
       "resumen": "En BIOPARC València se recrea la naturaleza salvaje del continente africano: el bosque ecuatorial, Madagascar, los grandes humedales y la sabana. Los animales, la vegetación y el paisaje forman un conjunto que permite al visitante aprender sobre las relaciones entre los organismos y elementos que co…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/bioparc-valencia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -679,7 +679,7 @@
       "resumen": "Ciencia, género, arte y nuevas tecnologías se conjugan en esta iniciativa de la Universitat Politècnica de València y el centro de innovación Las Naves del Ayuntamiento de València, que cuenta con la colaboración de la Fundación Española para la Ciencia y la Tecnología (FECYT) del Ministerio de Cien…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/ruta-dones-de-ciencia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -691,7 +691,7 @@
       "resumen": "Las cinco rutas de los árboles monumentales de València es una forma muy original y ecológica de visitar la ciudad. Se trata de recorrer varias zonas de la ciudad a través de sus árboles más curiosos. Árboles que por su tamaño, forma, edad, rareza, origen biológico, belleza o por ser protagonistas d…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/ruta-dels-arbres-monumentals-de-valencia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -703,7 +703,7 @@
       "resumen": "El anillo ciclista de la ciudad permite disfrutar a su paso de edificios y lugares emblemáticos de València. Todo un gusto ir en bicicleta y poder empaparse de la cultura y la historia de la ciudad.\n\nLa ruta te llevará a lugares tan icónicos como la Estación del Norte, diseñada por el arquitecto Dem…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/ruta-cultural-anell-ciclista",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -715,7 +715,7 @@
       "resumen": "El Museo de Prehistoria se crea en el año 1927 como una institución científica dedicada a conservar, investigar y difundir el rico patrimonio arqueológico valenciano. En el año 1982 se ubicó definitivamente en la antigua Beneficencia y en 1995 se abrieron al público las actuales Salas de Prehistoria…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museu-de-prehistoria-de-valencia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -727,7 +727,7 @@
       "resumen": "El Escalante es el proyecto escénico para la Infancia y la Juventud de la Diputación de València. Nacido en 1985, fue el primer teatro en España que apostó por ofrecer producciones y exhibiciones de calidad para los niños y a los jóvenes que, hasta entonces, solo se encontraban en el teatro para adu…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-escalante-programacio",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -739,307 +739,7 @@
       "resumen": "La Alquería de Félix cuenta con una exposición permanente que tiene por objetivo dar a conocer su historia y explicar cómo era antes la vida en la huerta. \n\nLa exposición está formada por ocho paneles expositivos que tienen por objetivo divulgar la historia y la arquitectura del edificio, su evoluci…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/exposicio-permanent-a-l-alqueria-de-felix",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "programacio-fins-a-final-d-any-carme-teatre",
-      "titulo": "Carme Teatre - Programación",
-      "categoria": "TEATRO",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Una escena que abre nuevos ámbitos de conexión con el público. Teatro de proximidad, independiente, alternativo, próximo, a tu lado y en València. Desde la comedia al drama, pasando por la tragedia y la tragicomedia: todas las experiencias son posibles en Sala Carme Teatre València. Amor y pasión po…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-fins-a-final-d-any-carme-teatre",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "teatre-olympia-programaci%C3%B3",
-      "titulo": "Teatro Olympia - Programación",
-      "categoria": "TEATRO",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": null,
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-olympia-programaci%C3%B3",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "teatre-talia-programacio",
-      "titulo": "Teatro Talia - Programación",
-      "categoria": "TEATRO",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Teatro Talia está ubicado en el casco antiguo de València. Se inauguró en 1928. En sus inicios, se representaban obras locales, tanto en valenciano como en castellano. Es de los teatros más pequeños de la Generalitat, con un aforo de unos 350 espectadores. Durante todo el año nos ofrece una amplia p…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-talia-programacio",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "drassanes-del-grau",
-      "titulo": "Atarazanas del Grao",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Las Atarazanas de València, construidas a finales del siglo XIV, fueron un importante centro para la construcción, reparación y almacenamiento de embarcaciones y mercancías, reflejando el papel clave del puerto de València en el comercio mediterráneo durante los siglos XIV al XVI. Declaradas Monumen…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/drassanes-del-grau",
-      "distritosMencionados": [
-        {
-          "distritoCodigo": "11",
-          "distritoNombre": "Poblats Maritims",
-          "coincidencia": "barrio",
-          "textoCoincidente": "El Grao",
-          "bajaConfianza": false
-        }
-      ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "centre-cultural-bancaixa",
-      "titulo": "Centro Cultural Bancaja - Actividades",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Entidad privada sin ánimo de lucro que trabaja en favor del progreso de las personas y la sociedad valenciana,  que fomenta la participación y el acceso a la cultura. Sus actividades culturales se centran en exposiciones, talleres didácticos, ciclos de conferencias, premios y el apoyo de la lengua y…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/centre-cultural-bancaixa",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "pogramacio-cultural-jardi-botanic",
-      "titulo": "Jardín Botánico - Programación",
-      "categoria": "CURSOS",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El Jardín Botánico de la Universitat de València es un museo vivo situado al casco histórico de la ciudad, un espacio universitario abierto al público que tiene como misión popularizar el mundo vegetal fomentando su estudio, enseñanza, divulgación y conservación, así como también su uso sostenible.…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/pogramacio-cultural-jardi-botanic",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "black-note-club-programacio",
-      "titulo": "Black Note Club - Programación",
-      "categoria": "MÚSICA",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Desde hace más de tres décadas, Black Note Club ha sido el epicentro de la música en directo en València y un referente a nivel nacional, ofreciendo una plataforma para artistas emergentes y consagrados. Black Note Club se ha convertido en el lugar de encuentro para los amantes de la música en vivo.…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/black-note-club-programacio",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "pogramacio-cultural-ateneo",
-      "titulo": "Ateneo Mercantil - Programación cultural",
-      "categoria": "CINE",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "La institución nace el 23 de marzo de 1879 para “atender las necesidades culturales y de formación, en su profesión, de los empleados del comercio”. En sus 139 años de vida, se ha consolidado como una de las instituciones de referencia de la sociedad civil valenciana, en materia cultural, mercantil…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/pogramacio-cultural-ateneo",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "palau-de-congressos-de-valencia-activitats",
-      "titulo": "Palacio de Congresos de València - Actividades",
-      "categoria": "CONGRESOS",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El edificio del Palacio de Congresos de València fue diseñado por el célebre arquitecto británico Norman Foster e  inaugurado en 1998. Dispone de tres auditorios, una gran sala de exposiciones y diversas salas de reuniones. En su programación, que ofrece eventos nacionales e internacionales, destaca…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/palau-de-congressos-de-valencia-activitats",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "fundacion-canada-blanch-programacion-cultural",
-      "titulo": "Fundación Cañada Blanch – Programación cultural",
-      "categoria": "CONFERENCIAS",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "La Fundación Cañada Blanch es un espacio dedicado a la cultura contemporánea, donde personas referentes en diferentes áreas comparten sus conocimientos y vivencias, permitiéndonos reflexionar sobre la realidad que nos rodea.\nLiteratura, arte, música, filosofía, género, ciencia, sociedad, humanidades…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/fundacion-canada-blanch-programacion-cultural",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "sala-russafa-programacio-cultural",
-      "titulo": "Sala Russafa - Programación cultural",
-      "categoria": "DANZA",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "La Sala Russafa nace en 2011, en pleno barrio de Ruzafa, un barrio de arraigados hábitos culturales. En el teatro del Centro Cultural se programan piezas dirigidas al público familiar, adulto o escolar dentro de distintos ciclos, dando cabida al teatro clásico y contemporáneo y a cualquier disciplin…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/sala-russafa-programacio-cultural",
-      "distritosMencionados": [
-        {
-          "distritoCodigo": "02",
-          "distritoNombre": "l'Eixample",
-          "coincidencia": "barrio",
-          "textoCoincidente": "Ruzafa",
-          "bajaConfianza": false
-        }
-      ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "el-centre-museistic-la-beneficencia",
-      "titulo": "El Centro Museístico 'La Beneficencia' - Actividades",
-      "categoria": "AGENDA INFANTIL",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": null,
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/el-centre-museistic-la-beneficencia",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "collegi-major-rector-peset-programacio",
-      "titulo": "Colegio Mayor Rector Peset - Programación cultural",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El Colegio Mayor Rector Peset se ha consolidado en la ciudad de Valencia como un punto de encuentro de la universidad, la sociedad civil y las entidades sociales y culturales de la ciudad de Valencia, en la programación de sus actividades culturales, formativas y en la transmisión de sus experiencia…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/collegi-major-rector-peset-programacio",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "museu-faller-de-valencia",
-      "titulo": "Museo Fallero de València",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El actual Museo Fallero de València está instalado desde 1971 en el antiguo Convento de la Casa Misión de San Vicente de Paúl está integrado por la colección de ninots indultados grandes, e infantiles, así como por los carteles anunciadores ganadores y finalistas de las Fallas, los cuadros que retra…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museu-faller-de-valencia",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "teatre-el-musical-programacio",
-      "titulo": "Teatro El Musical – Programación",
-      "categoria": "TEATRO",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El TEM es algo más que un teatro, se ha convertido en un centro cultural al servicio del ciudadano y de sus asociaciones, un laboratorio de escena que también ofrece talleres y actividades participativas. Ubicado en el barrio Cabanyal, es un edificio emblemático. \nCon una programación de primerísimo…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-el-musical-programacio",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "programacio-fins-a-final-d-any-teatre-flumen",
-      "titulo": "Teatro Flumen - Programación",
-      "categoria": "CINE",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "En concreto Flumen teatro València es un destino de diversión que aporta muchos valores añadidos. Gracias a nuestra reciente reforma, toda la sala está equipada de butacas cómodas que harán de tu estancia un momento inolvidable que junto con los actores de la función pasará en un abrir y cerrar de o…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-fins-a-final-d-any-teatre-flumen",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "museo-valencia-d-etnologia-actividades",
-      "titulo": "L’ETNO, Museu Valencià d'Etnologia- Programación",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "L’ETNO, Museu Valencià d'Etnología se creó en 1982 para recoger, estudiar y difundir todo aquello relacionado con la cultura popular y tradicional valenciana. En el año 2023 fue elegido Museo Europeo del Año por los premios EMYA del Consejo de Europa.\nComo museo de la cultura popular valenciana, inv…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museo-valencia-d-etnologia-actividades",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "programacion-cultural-teatro-circulo",
-      "titulo": "Teatro Círculo - Programación",
-      "categoria": "TEATRO",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Teatro Círculo es un centro de creación, producción teatral y exhibición de las artes vivas contemporáneas con compañía estable, un laboratorio, un taller de entrenamiento y un espacio de acogida de residencias. Cuenta con un equipo artístico, con colaboradores en distintos ámbitos, con un espacio q…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacion-cultural-teatro-circulo",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "museu-de-la-setmana-santa-marinera",
-      "titulo": "Museo de la Semana Santa Marinera",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El Museo de la Semana Santa Marinera “Salvador Caurín” de València está ubicado en un barrio típicamente marinero. La vistosidad de sus trajes, la riqueza simbólica y la singularidad de sus celebraciones son perceptibles en las imágenes y colección de trajes y elementos expuestos en el Museo y que,…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museu-de-la-setmana-santa-marinera",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "cafe-mercedes-jazz-programacio",
-      "titulo": "Café Mercedes Jazz - Programación",
-      "categoria": "MÚSICA",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Ubicado en el carismático barrio de Russafa, Café Mercedes Jazz abrió sus puertas en el año 2007. Es un espacio cultural al servicio de la música, los músicos y el público, y tiene como objetivo ser una plataforma para la creación musical y el intercambio cultural y artístico. Su actividad principal…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/cafe-mercedes-jazz-programacio",
-      "distritosMencionados": [
-        {
-          "distritoCodigo": "02",
-          "distritoNombre": "l'Eixample",
-          "coincidencia": "barrio",
-          "textoCoincidente": "Russafa",
-          "bajaConfianza": false
-        }
-      ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "programacio-teatro-la-estrella",
-      "titulo": "Teatro La Estrella - Programación",
-      "categoria": "AGENDA INFANTIL",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "La compañía de Teatro de Marionetas la Estrella cuenta con una larga trayectoria produciendo montajes infantiles, con más de veinte espectáculos producidos tanto para la programación estable de nuestras salas en Valencia, como para gira y festivales nacionales e internacionales. A lo largo de estos…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-teatro-la-estrella",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "programacio-muvim",
-      "titulo": "MUVIM - Programación cultural",
-      "categoria": "EXPOSICIONES",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "El MuVIM es un museo de ideas, consagrado a preservar y dar a conocer las ideas y valores que han hecho posible el mundo moderno.\nLas actividades y exposiciones siempre ofrecen un valor añadido: son algo más que una muestra de objetos, se sirven de objetos para expresar ideas. \nIdeas que pretenden h…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-muvim",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
-      "source": "ajuntament-valencia-scraping"
-    },
-    {
-      "id": "programacio-cultural-octubre-centre-de-cultura-contemporania",
-      "titulo": "Octubre CCC - Programación cultural",
-      "categoria": "CINE",
-      "fechaInicio": "2026-01-01T00:00:00.000Z",
-      "fechaFin": "2026-12-30T00:00:00.000Z",
-      "resumen": "Impulsado por Acción Cultural del País Valenciano (ACPV) y la Institución Cívica y de Pensamiento Joan Fuster (IJF), en 2006 abrió en el coro de València el Octubre Centro de Cultura Contemporánea (OCCC), una apuesta firme por el revifament de la cultura y la sociedad de todo nuestro país desde una…",
-      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-cultural-octubre-centre-de-cultura-contemporania",
-      "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1051,7 +751,7 @@
       "resumen": "En el espectacular edificio diseñado por Santiago Calatrava los visitantes cuentan con más de 26.000 metros cuadrados de exposiciones relacionadas con la actualidad científica y tecnológica. La interactividad llena es una de sus señales de identidad, debajo el lema “Prohibido no tocar, no sentir, no…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-cultural-museu-de-les-ciencies",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1063,7 +763,7 @@
       "resumen": "LocoClub está ubicado en pleno centro de la ciudad de València. Es un espacio amplio y abierto donde se realizan diferentes actividades, principalmente conciertos y música en directo, pero también ofrece la posibilidad de celebrar otro tipo de eventos. Con una programación variada que abarca desde r…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/loco-club-programaci%C3%B3",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1083,7 +783,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1095,7 +795,7 @@
       "resumen": "En el siglo VIII se construyó sobre su solar la mezquita mayor de Balansiya, que sirvió de catedral tras la fundación del Reino cristiano de València por Jaime I el Conquistador en 1238, y el 22 de junio de 1262 el Obispo Fray Andrés de Albalat O. P. puso la primera piedra de la actual Catedral. En…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/catedral-de-valencia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1107,7 +807,7 @@
       "resumen": null,
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/ivac-filmoteca-programacio",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1119,7 +819,7 @@
       "resumen": "Caixaforum València se ubica en el complejo arquitectónico de la Ciutat de les Arts i les Ciències, un conjunto único dedicado a la divulgación científica y cultural. Caixaforum, el estandarte cultural de la Fundación ”la Caixa”, apuesta por la divulgación del conocimiento, la cultura y la ciencia c…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-cultural-caixaforum-valencia",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1131,7 +831,7 @@
       "resumen": "El Ajuntament de València, a través de la Concejalía de Acció Cultural, gestiona este espacio escénico ubicado en la calle Joan Verdeguer. Artistas valencianos y propuestas internacionales, con el denominador común de los nuevos lenguajes escénicos, se han convertido en el motor de una nueva etapa c…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/la-mutant-espai-d-arts-vives",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1143,7 +843,307 @@
       "resumen": "El Teatro Principal de València, inaugurado en 1832 y ubicado en pleno corazón de la ciudad, es uno de los espacios culturales más icónicos y emblemáticos de la Comunidad Valenciana. Su historia y tradición lo han consolidado como el escenario perfecto para acoger los espectáculos más destacados de…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-principal-programacio",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "fundacion-canada-blanch-programacion-cultural",
+      "titulo": "Fundación Cañada Blanch – Programación cultural",
+      "categoria": "CONFERENCIAS",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "La Fundación Cañada Blanch es un espacio dedicado a la cultura contemporánea, donde personas referentes en diferentes áreas comparten sus conocimientos y vivencias, permitiéndonos reflexionar sobre la realidad que nos rodea.\nLiteratura, arte, música, filosofía, género, ciencia, sociedad, humanidades…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/fundacion-canada-blanch-programacion-cultural",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "sala-russafa-programacio-cultural",
+      "titulo": "Sala Russafa - Programación cultural",
+      "categoria": "DANZA",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "La Sala Russafa nace en 2011, en pleno barrio de Ruzafa, un barrio de arraigados hábitos culturales. En el teatro del Centro Cultural se programan piezas dirigidas al público familiar, adulto o escolar dentro de distintos ciclos, dando cabida al teatro clásico y contemporáneo y a cualquier disciplin…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/sala-russafa-programacio-cultural",
+      "distritosMencionados": [
+        {
+          "distritoCodigo": "02",
+          "distritoNombre": "l'Eixample",
+          "coincidencia": "barrio",
+          "textoCoincidente": "Ruzafa",
+          "bajaConfianza": false
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "el-centre-museistic-la-beneficencia",
+      "titulo": "El Centro Museístico 'La Beneficencia' - Actividades",
+      "categoria": "AGENDA INFANTIL",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": null,
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/el-centre-museistic-la-beneficencia",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "collegi-major-rector-peset-programacio",
+      "titulo": "Colegio Mayor Rector Peset - Programación cultural",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El Colegio Mayor Rector Peset se ha consolidado en la ciudad de Valencia como un punto de encuentro de la universidad, la sociedad civil y las entidades sociales y culturales de la ciudad de Valencia, en la programación de sus actividades culturales, formativas y en la transmisión de sus experiencia…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/collegi-major-rector-peset-programacio",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "museu-faller-de-valencia",
+      "titulo": "Museo Fallero de València",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El actual Museo Fallero de València está instalado desde 1971 en el antiguo Convento de la Casa Misión de San Vicente de Paúl está integrado por la colección de ninots indultados grandes, e infantiles, así como por los carteles anunciadores ganadores y finalistas de las Fallas, los cuadros que retra…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museu-faller-de-valencia",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "teatre-el-musical-programacio",
+      "titulo": "Teatro El Musical – Programación",
+      "categoria": "TEATRO",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El TEM es algo más que un teatro, se ha convertido en un centro cultural al servicio del ciudadano y de sus asociaciones, un laboratorio de escena que también ofrece talleres y actividades participativas. Ubicado en el barrio Cabanyal, es un edificio emblemático. \nCon una programación de primerísimo…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-el-musical-programacio",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "programacio-fins-a-final-d-any-teatre-flumen",
+      "titulo": "Teatro Flumen - Programación",
+      "categoria": "CINE",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "En concreto Flumen teatro València es un destino de diversión que aporta muchos valores añadidos. Gracias a nuestra reciente reforma, toda la sala está equipada de butacas cómodas que harán de tu estancia un momento inolvidable que junto con los actores de la función pasará en un abrir y cerrar de o…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-fins-a-final-d-any-teatre-flumen",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "museo-valencia-d-etnologia-actividades",
+      "titulo": "L’ETNO, Museu Valencià d'Etnologia- Programación",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "L’ETNO, Museu Valencià d'Etnología se creó en 1982 para recoger, estudiar y difundir todo aquello relacionado con la cultura popular y tradicional valenciana. En el año 2023 fue elegido Museo Europeo del Año por los premios EMYA del Consejo de Europa.\nComo museo de la cultura popular valenciana, inv…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museo-valencia-d-etnologia-actividades",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "programacion-cultural-teatro-circulo",
+      "titulo": "Teatro Círculo - Programación",
+      "categoria": "TEATRO",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Teatro Círculo es un centro de creación, producción teatral y exhibición de las artes vivas contemporáneas con compañía estable, un laboratorio, un taller de entrenamiento y un espacio de acogida de residencias. Cuenta con un equipo artístico, con colaboradores en distintos ámbitos, con un espacio q…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacion-cultural-teatro-circulo",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "museu-de-la-setmana-santa-marinera",
+      "titulo": "Museo de la Semana Santa Marinera",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El Museo de la Semana Santa Marinera “Salvador Caurín” de València está ubicado en un barrio típicamente marinero. La vistosidad de sus trajes, la riqueza simbólica y la singularidad de sus celebraciones son perceptibles en las imágenes y colección de trajes y elementos expuestos en el Museo y que,…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museu-de-la-setmana-santa-marinera",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "cafe-mercedes-jazz-programacio",
+      "titulo": "Café Mercedes Jazz - Programación",
+      "categoria": "MÚSICA",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Ubicado en el carismático barrio de Russafa, Café Mercedes Jazz abrió sus puertas en el año 2007. Es un espacio cultural al servicio de la música, los músicos y el público, y tiene como objetivo ser una plataforma para la creación musical y el intercambio cultural y artístico. Su actividad principal…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/cafe-mercedes-jazz-programacio",
+      "distritosMencionados": [
+        {
+          "distritoCodigo": "02",
+          "distritoNombre": "l'Eixample",
+          "coincidencia": "barrio",
+          "textoCoincidente": "Russafa",
+          "bajaConfianza": false
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "programacio-teatro-la-estrella",
+      "titulo": "Teatro La Estrella - Programación",
+      "categoria": "AGENDA INFANTIL",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "La compañía de Teatro de Marionetas la Estrella cuenta con una larga trayectoria produciendo montajes infantiles, con más de veinte espectáculos producidos tanto para la programación estable de nuestras salas en Valencia, como para gira y festivales nacionales e internacionales. A lo largo de estos…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-teatro-la-estrella",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "programacio-muvim",
+      "titulo": "MUVIM - Programación cultural",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El MuVIM es un museo de ideas, consagrado a preservar y dar a conocer las ideas y valores que han hecho posible el mundo moderno.\nLas actividades y exposiciones siempre ofrecen un valor añadido: son algo más que una muestra de objetos, se sirven de objetos para expresar ideas. \nIdeas que pretenden h…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-muvim",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "programacio-cultural-octubre-centre-de-cultura-contemporania",
+      "titulo": "Octubre CCC - Programación cultural",
+      "categoria": "CINE",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Impulsado por Acción Cultural del País Valenciano (ACPV) y la Institución Cívica y de Pensamiento Joan Fuster (IJF), en 2006 abrió en el coro de València el Octubre Centro de Cultura Contemporánea (OCCC), una apuesta firme por el revifament de la cultura y la sociedad de todo nuestro país desde una…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-cultural-octubre-centre-de-cultura-contemporania",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "programacio-fins-a-final-d-any-carme-teatre",
+      "titulo": "Carme Teatre - Programación",
+      "categoria": "TEATRO",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Una escena que abre nuevos ámbitos de conexión con el público. Teatro de proximidad, independiente, alternativo, próximo, a tu lado y en València. Desde la comedia al drama, pasando por la tragedia y la tragicomedia: todas las experiencias son posibles en Sala Carme Teatre València. Amor y pasión po…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/programacio-fins-a-final-d-any-carme-teatre",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "teatre-olympia-programaci%C3%B3",
+      "titulo": "Teatro Olympia - Programación",
+      "categoria": "TEATRO",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": null,
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-olympia-programaci%C3%B3",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "teatre-talia-programacio",
+      "titulo": "Teatro Talia - Programación",
+      "categoria": "TEATRO",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Teatro Talia está ubicado en el casco antiguo de València. Se inauguró en 1928. En sus inicios, se representaban obras locales, tanto en valenciano como en castellano. Es de los teatros más pequeños de la Generalitat, con un aforo de unos 350 espectadores. Durante todo el año nos ofrece una amplia p…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-talia-programacio",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "drassanes-del-grau",
+      "titulo": "Atarazanas del Grao",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Las Atarazanas de València, construidas a finales del siglo XIV, fueron un importante centro para la construcción, reparación y almacenamiento de embarcaciones y mercancías, reflejando el papel clave del puerto de València en el comercio mediterráneo durante los siglos XIV al XVI. Declaradas Monumen…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/drassanes-del-grau",
+      "distritosMencionados": [
+        {
+          "distritoCodigo": "11",
+          "distritoNombre": "Poblats Maritims",
+          "coincidencia": "barrio",
+          "textoCoincidente": "El Grao",
+          "bajaConfianza": false
+        }
+      ],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "centre-cultural-bancaixa",
+      "titulo": "Centro Cultural Bancaja - Actividades",
+      "categoria": "EXPOSICIONES",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Entidad privada sin ánimo de lucro que trabaja en favor del progreso de las personas y la sociedad valenciana,  que fomenta la participación y el acceso a la cultura. Sus actividades culturales se centran en exposiciones, talleres didácticos, ciclos de conferencias, premios y el apoyo de la lengua y…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/centre-cultural-bancaixa",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "pogramacio-cultural-jardi-botanic",
+      "titulo": "Jardín Botánico - Programación",
+      "categoria": "CURSOS",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El Jardín Botánico de la Universitat de València es un museo vivo situado al casco histórico de la ciudad, un espacio universitario abierto al público que tiene como misión popularizar el mundo vegetal fomentando su estudio, enseñanza, divulgación y conservación, así como también su uso sostenible.…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/pogramacio-cultural-jardi-botanic",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "black-note-club-programacio",
+      "titulo": "Black Note Club - Programación",
+      "categoria": "MÚSICA",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "Desde hace más de tres décadas, Black Note Club ha sido el epicentro de la música en directo en València y un referente a nivel nacional, ofreciendo una plataforma para artistas emergentes y consagrados. Black Note Club se ha convertido en el lugar de encuentro para los amantes de la música en vivo.…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/black-note-club-programacio",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "pogramacio-cultural-ateneo",
+      "titulo": "Ateneo Mercantil - Programación cultural",
+      "categoria": "CINE",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "La institución nace el 23 de marzo de 1879 para “atender las necesidades culturales y de formación, en su profesión, de los empleados del comercio”. En sus 139 años de vida, se ha consolidado como una de las instituciones de referencia de la sociedad civil valenciana, en materia cultural, mercantil…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/pogramacio-cultural-ateneo",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
+      "source": "ajuntament-valencia-scraping"
+    },
+    {
+      "id": "palau-de-congressos-de-valencia-activitats",
+      "titulo": "Palacio de Congresos de València - Actividades",
+      "categoria": "CONGRESOS",
+      "fechaInicio": "2026-01-01T00:00:00.000Z",
+      "fechaFin": "2026-12-30T00:00:00.000Z",
+      "resumen": "El edificio del Palacio de Congresos de València fue diseñado por el célebre arquitecto británico Norman Foster e  inaugurado en 1998. Dispone de tres auditorios, una gran sala de exposiciones y diversas salas de reuniones. En su programación, que ofrece eventos nacionales e internacionales, destaca…",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/palau-de-congressos-de-valencia-activitats",
+      "distritosMencionados": [],
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1155,7 +1155,7 @@
       "resumen": "Edificio situado en el puerto de Valencia, de planta rectangular y torre con reloj de cuatro esferas y remate cupuliforme. La decoración de sus cuatro fachadas es de tradición neoplateresca, aunque en su reconstrucción de 1939 se simplificó hacia formas más planas y sobrias. Actualmente se utiliza c…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/sala-exposicions-edifici-del-rellotge",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1167,7 +1167,7 @@
       "resumen": "Feria València ofrece el mejor marco para conjugar la celebración de acontecimientos nacionales e internacionales en un entorno que anima a disfrutar del clima y la gastronomía. Con un siglo de existencia, es el recinto organizador de acontecimientos más antiguo de España (1917). Dispone de la super…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/fira-de-valencia-agenda",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1179,7 +1179,7 @@
       "resumen": "Bombas Gens Centre d’Arts Digitals es un lugar de encuentro para todas las propuestas vinculadas al arte y tecnología de nueva generación con una agenda viva, que complementa la oferta expositiva, con eventos, actividades, visitas guiadas patrimoniales y programas formativos especializados.\n\nAgenda…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/bombas-gens-centre-d-arts-digitals-cas",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1191,7 +1191,7 @@
       "resumen": "El museo Iluziona ofrece un ambiente único y divertido que combina cultura, arte y entretenimiento para atraer a diversos públicos. Proporciona numerosas oportunidades para capturar fotos memorables con efectos visuales asombrosos y fomenta la interacción entre visitantes.\n\nMás información",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/museo-iluziona-cas",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1203,7 +1203,7 @@
       "resumen": "El Consejo Superior de Investigaciones Científicas (CSIC) cuenta en el centro de la ciudad de València con la Casa de la Ciència, a su vez sede de su Delegación en la Comunidad Valenciana. Entre sus objetivos se encuentra acercar la actividad científico-técnica de los centros del CSIC a la sociedad.…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/casa-de-la-ciencia-del-csic-programacion",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1215,7 +1215,7 @@
       "resumen": "El Instituto Interuniversitario López Piñero es un centro dedicado a la investigación y la divulgación en torno a los estudios históricos y sociales sobre la medicina, la tecnología, la ciencia y el medioambiente. Cuenta con programas propios de Máster y Doctorado en \"Historia de la ciencia y comuni…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/institut-interuniversitari-lopez-pinero-programacio",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1235,7 +1235,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1247,7 +1247,7 @@
       "resumen": "L'Hemisfèric, fou el primer edifici de la Ciutat de les Arts i les Ciències que va obrir les seues portes al públic. És un edifici dissenyat per a projeccions digitals i de cine IMAX, que te faran viure aventures a través d'imatges espectaculars. És la sala més gran d'Espanya que alberga tres sistem…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/hemisferic-ciutat-arts-i-ciencies-programacio",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1259,7 +1259,7 @@
       "resumen": "El Teatro Rialto fue construido en el año 1939 por iniciativa de la familia González Galindo. La estructura del edificio es compleja; cine, salón de té y restaurante en su origen, después de la rehabilitación se habilitó una sala para las proyecciones cinematográficas de la filmoteca de la Generalit…",
       "url": "https://www.valencia.es/cas/agenda-de-la-ciudad/-/content/teatre-rialto-programacio",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "ajuntament-valencia-scraping"
     },
     {
@@ -1279,7 +1279,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "valencia-cf-scraping",
       "impactoViaPublica": true
     },
@@ -1300,7 +1300,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "valencia-cf-scraping",
       "impactoViaPublica": true
     },
@@ -1313,7 +1313,7 @@
       "resumen": "Jornada 3 de LaLiga en el Ciutat de València. Levante UD - Real Betis, 15:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1326,7 +1326,7 @@
       "resumen": "Jornada 5 de LaLiga en el Ciutat de València. Levante UD - FC Barcelona, 14:15h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1339,7 +1339,7 @@
       "resumen": "Jornada 8 de LaLiga en el Ciutat de València. Levante UD - Sevilla FC, 19:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1352,7 +1352,7 @@
       "resumen": "Jornada 6 de LaLiga en el Ciutat de València. Levante UD - Athletic Club, 18:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1365,7 +1365,7 @@
       "resumen": "Jornada 11 de LaLiga en el Ciutat de València. Levante UD - Atlético de Madrid, 13:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1378,7 +1378,7 @@
       "resumen": "Jornada 13 de LaLiga en el Ciutat de València. Levante UD - Elche CF, 20:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1391,7 +1391,7 @@
       "resumen": "Jornada 14 de LaLiga en el Ciutat de València. Levante UD - R. Racing Club, 20:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1404,7 +1404,7 @@
       "resumen": "Jornada 16 de LaLiga en el Ciutat de València. Levante UD - Deportivo Alavés, 13:00h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1417,7 +1417,7 @@
       "resumen": "Jornada 18 de LaLiga en el Ciutat de València. Levante UD - Valencia CF, 15:15h.",
       "url": "https://www.levanteud.com/partidos",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "levante-ud-scraping",
       "impactoViaPublica": true
     },
@@ -1438,7 +1438,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1459,7 +1459,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1480,7 +1480,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1501,7 +1501,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1522,7 +1522,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1543,7 +1543,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1564,7 +1564,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1585,7 +1585,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "roig-arena-scraping",
       "impactoViaPublica": true
     },
@@ -1598,7 +1598,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/mini-maraton-valencia-msc-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1611,7 +1611,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/maraton-valencia-trinidad-alfonso-zurich-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1624,7 +1624,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/xvii-volta-a-peu-de-les-falles-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1645,7 +1645,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1658,7 +1658,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/ix-carrera-marta-fernandez-de-castro-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1671,7 +1671,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/xii-carrera-jose-antonio-redolat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1684,7 +1684,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/viii-volta-a-peu-per-la-discapacitat-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1697,7 +1697,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1710,7 +1710,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1723,7 +1723,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/xxviii-carrera-popular-galapagos-3f-circuit-de-carreres-caixa-popular-ciutat-de-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1736,7 +1736,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/15k-nocturna-valencia-gana-energia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1757,7 +1757,7 @@
           "bajaConfianza": false
         }
       ],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1770,7 +1770,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/medio-maraton-valencia-trinidad-alfonso-wizz-air-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1783,7 +1783,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/carrera-de-empresas-valencia-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1796,7 +1796,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/carrera-10kfem-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1809,7 +1809,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/15k-y-7-5k-abierta-al-mar-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1822,7 +1822,7 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/10k-valencia-ibercaja-by-kiprun-2027-5k-valencia-ibercaja-2027/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     },
@@ -1835,11 +1835,11 @@
       "resumen": "Carrera popular organizada por la Fundación Deportiva Municipal de València.",
       "url": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
       "distritosMencionados": [],
-      "fetchedAt": "2026-12-25T04:46:32.603Z",
+      "fetchedAt": "2026-12-25T13:06:47.443Z",
       "source": "fdm-valencia-carreras-scraping",
       "impactoViaPublica": true
     }
   ],
-  "fetchedAt": "2026-12-25T04:46:32.603Z",
+  "fetchedAt": "2026-12-25T13:06:47.443Z",
   "estructuraSospechosa": false
 }
